@@ -37,6 +37,6 @@ Geliştirme sürecinde karşılaşılan bazı temel sorunlar ve uygulanan çöz�
 * **Erişim Problemleri:** Kurulum sırasında düzgün çalışmayan servisler kontrol edilip yeniden başlatılmış ve yapılandırma dosyaları gözden geçirilmiştir.
 * **Sentaks ve Yapılandırma Hataları:** Dosyalardaki eksik veya hatalı satırlar düzeltildikten sonra servisler (Apache/Bind9) yeniden yüklenmiştir.
 * **VirtualHost Etkinleştirme:** Apache kurulduktan sonra sitenin tarayıcıdan açılmaması sorunu, `sudo a2ensite` komutu kullanılarak site yapılandırmasının aktif edilmesi ve servisin yeniden başlatılmasıyla çözülmüştür.
-
+.
 ## 👨‍💻 Geliştirici
 **Muhammed Fatih Göral** - Bursa Teknik Üniversitesi / Bilgisayar Mühendisliği
