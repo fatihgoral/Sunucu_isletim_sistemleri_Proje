@@ -39,4 +39,4 @@ Geliştirme sürecinde karşılaşılan bazı temel sorunlar ve uygulanan çöz�
 * **VirtualHost Etkinleştirme:** Apache kurulduktan sonra sitenin tarayıcıdan açılmaması sorunu, `sudo a2ensite` komutu kullanılarak site yapılandırmasının aktif edilmesi ve servisin yeniden başlatılmasıyla çözülmüştür.
 .
 ## 👨‍💻 Geliştirici
-**Muhammed Fatih Göral** - Bursa Teknik Üniversitesi / Bilgisayar Mühendisliği
+**Fatih Göral** 
