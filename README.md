@@ -19,12 +19,10 @@ Bu proje, Debian tabanlı bir sunucu üzerinde Apache web sunucusu ve Bind9 DNS 
 ### 1. Ağ Ayarlarının Kontrolü ve Hazırlık
 Sunucu kurulumunun ardından, sistemin ağ arayüzleri kontrol edilerek bağlantıya hazır olduğu doğrulanmıştır. `ip link show` komutu ile loopback ve fiziksel ağ arayüzlerinin aktif durumu listelenmiştir.
 
-![Ağ Arayüzleri Kontrolü - Terminal](ss1.png)
-
 ### 2. Apache Web Sunucusu Kurulumu
 Sistem paketleri güncellendikten sonra `apt install apache2` komutu ile Apache sunucusu kurulmuştur. Ana domain için `/var/www/fatihgoral.com` dizini kök dizin olarak oluşturulmuş ve VirtualHost yapılandırması (`ServerName`, `DocumentRoot`) tamamlanmıştır.
 
-![Ana Domain Web Arayüzü](ss2.png)
+![Ana Domain Web Arayüzü](ss1.png)
 
 ### 3. Bind9 DNS Sunucusu Yapılandırması
 Alan adı çözümlemeleri için Bind9 paketi kurulmuştur. `named.conf.local` dosyası üzerinden ana domain için zone tanımlaması yapılmış ve sistemin `resolv.conf` dosyasına sunucunun kendi IP adresi (`10.95.82.75`) nameserver olarak eklenmiştir.
@@ -32,9 +30,7 @@ Alan adı çözümlemeleri için Bind9 paketi kurulmuştur. `named.conf.local` d
 ### 4. Subdomain Oluşturma ve Doğrulama
 Ana domain altında `donanim.fatihgoral.com` subdomaini için ayrı bir web dizini (DocumentRoot) ve VirtualHost dosyası hazırlanmıştır. DNS zone dosyasında bu subdomain için gerekli 'A' kaydı tanımlanarak IP adresine yönlendirilmesi sağlanmıştır. Son olarak, `dig` komutu ile DNS sorguları detaylı şekilde test edilmiştir.
 
-![DNS Çözümleme Testi - Terminal](ss3.png)
-
-![Subdomain Web Arayüzü](ss4.png)
+![Subdomain Web Arayüzü](ss2.png)
 
 ## 🛑 Karşılaşılan Sorunlar ve Çözümler
 Geliştirme sürecinde karşılaşılan bazı temel sorunlar ve uygulanan çözüm adımları:
@@ -43,4 +39,4 @@ Geliştirme sürecinde karşılaşılan bazı temel sorunlar ve uygulanan çöz�
 * **VirtualHost Etkinleştirme:** Apache kurulduktan sonra sitenin tarayıcıdan açılmaması sorunu, `sudo a2ensite` komutu kullanılarak site yapılandırmasının aktif edilmesi ve servisin yeniden başlatılmasıyla çözülmüştür.
 
 ## 👨‍💻 Geliştirici
-**Muhammed Fatih Göral** Bursa Teknik Üniversitesi - Bilgisayar Mühendisliği
+**Muhammed Fatih Göral** - Bursa Teknik Üniversitesi / Bilgisayar Mühendisliği
