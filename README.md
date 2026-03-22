@@ -41,4 +41,3 @@ Geliştirme sürecinde karşılaşılan bazı temel sorunlar ve uygulanan çöz�
 ## 👨‍💻 Geliştirici
 **Fatih Göral** 
 
-.
